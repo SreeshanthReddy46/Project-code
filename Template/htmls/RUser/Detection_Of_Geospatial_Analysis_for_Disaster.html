@@ -1,0 +1,168 @@
+{% extends 'RUser/Header.html' %}
+{% block userblock %}
+
+
+<link rel="icon" href="images/icon.png" type="image/x-icon" />
+
+	<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css?family=Righteous" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Fredoka+One" rel="stylesheet">
+
+
+
+		<style>
+			body {background-color:#000000;}
+			.container-fluid {padding:50px;}
+			.container{background-color:white;padding:50px;   }
+			#title{font-family: 'Fredoka One', cursive;
+}
+			.text-uppercase{
+			font-family: 'Righteous', cursive;
+
+			}
+			.tweettext{
+
+    border: 2px solid yellowgreen;
+    width: 904px;
+    height: 202px;
+    overflow: scroll;
+    background-color:;
+}
+		.style1 {
+	color: red;
+	font-weight: bold;
+  font-family: 'Times New Roman', Times, serif;
+}
+.style4 {color: orange; font-weight: bold;font-family: 'Times New Roman', Times, serif; }
+.style6 {
+	font-size: 24px;
+	color: orange;
+	font-weight: bold;
+}
+        .style7 {color: #FFFFFF}
+        .style8 {color: orange}
+        </style>
+
+	<body>
+	<div class="container-fluid">
+		<div class="container">
+
+			<div class="row">
+				<div class="col-md-5">
+
+                   <form role="form" method="POST" >
+						{% csrf_token %}
+						<fieldset>
+							<p class="text-uppercase pull-center style1">Detection Of Geospatial Analysis for Disaster </p>
+                            <hr>
+
+                                {% csrf_token %}
+                                <table width="992" align="center">
+                                  <tr>
+                                    <td height="44" colspan="4" bgcolor="#ADD8E6"><div align="center" class="style4">ENTER DATASETS DETAILS HERE !!! </div></td>
+                                  </tr>
+                                  <tr>
+                                    <td width="289" height="44" bgcolor="#ADD8E6"><div align="center" class="style4">Enter Fid</div></td>
+                                    <td width="200"><input type="text" name="Fid"></td>
+                                    <td width="340" bgcolor="#ADD8E6"><div align="center" class="style4">Enter EDate</div></td>
+                                    <td width="273"><input type="text" name="EDate"></td>
+                                  </tr>
+                                  <tr>
+                                    <td height="44" bgcolor="#ADD8E6"><div align="center" class="style4">Enter ETime</div></td>
+                                    <td><input name="ETime" type="text"></td>
+                                    <td bgcolor="#ADD8E6"><div align="center" class="style4">Enter Latitude</div></td>
+                                    <td><input type="text" name="Latitude"></td>
+                                  </tr>
+                                  <tr>
+                                    <td height="44" bgcolor="#ADD8E6"><div align="center" class="style4">
+                                      <div align="center">Enter Longitude</div>
+                                    </div></td>
+                                    <td><input type="text" name="Longitude"></td>
+                                    <td bgcolor="#ADD8E6"><div align="center" class="style4">
+                                      <div align="center">Enter Type</div>
+                                    </div></td>
+                                    <td><input type="text" name="Type"></td>
+                                  </tr>
+                                  <tr>
+                                    <td height="44" bgcolor="#ADD8E6"><div align="center"><strong><span class="style8">Enter</span> <span class="style8">Depth</span></strong></div></td>
+                                    <td><input type="text" name="Depth"></td>
+                                    <td bgcolor="#ADD8E6"><div align="center"><span class="style4">Enter</span> <span class="style4">Depth_Error</span></div></td>
+                                    <td><input type="text" name="Depth_Error"></td>
+                                  </tr>
+                                  <tr>
+                                    <td height="44" bgcolor="#ADD8E6"><div align="center"><strong><span class="style8">Enter</span> <span class="style8">Depth_Seismic_Stations</span></strong></div></td>
+                                    <td><input type="text" name="Depth_Seismic_Stations"></td>
+                                    <td bgcolor="#ADD8E6"><div align="center"><span class="style4">Enter</span> <span class="style4">Magnitude</span></div></td>
+                                    <td><input type="text" name="Magnitude"></td>
+                                  </tr>
+                                  <tr>
+                                    <td height="44" bgcolor="#ADD8E6"><div align="center"><strong><span class="style8">Enter</span> <span class="style8">Magnitude_Type</span></strong></div></td>
+                                    <td><input type="text" name="Magnitude_Type"></td>
+                                    <td bgcolor="#ADD8E6"><div align="center"><span class="style4">Enter</span> <span class="style4">Azimuthal_Gap</span></div></td>
+                                    <td><input type="text" name="Azimuthal_Gap"></td>
+                                  </tr>
+                                  <tr>
+                                    <td height="44" bgcolor="#ADD8E6"><div align="center"><strong><span class="style8">Enter Root_Mean_Square</span></strong></div></td>
+                                    <td><input type="text" name="Root_Mean_Square"></td>
+                                    <td bgcolor="#ADD8E6"><div align="center"><span class="style4">Enter</span> <span class="style4">EID</span></div></td>
+                                    <td><input type="text" name="EID"></td>
+                                  </tr>
+                                  <tr>
+                                    <td height="44" bgcolor="#ADD8E6"><div align="center"><strong><span class="style8">Enter</span> <span class="style8">Source </span></strong></div></td>
+                                    <td><input type="text" name="Source"></td>
+                                    <td bgcolor="#ADD8E6"><div align="center"><span class="style4">Enter</span> <span class="style4">Location_Source</span></div></td>
+                                    <td><input type="text" name="Location_Source"></td>
+                                  </tr>
+                                  <tr>
+                                    <td height="44" bgcolor="#ADD8E6"><div align="center" class="style4">Enter Magnitude_Source</div></td>
+                                    <td><input type="text" name="Magnitude_Source"></td>
+                                    <td bgcolor="#FFFFFF">&nbsp;</td>
+                                    <td>&nbsp;</td>
+                                  </tr>
+                                  <tr>
+                                    <td height="44" bgcolor="#FFFFFF"><div align="center" class="style4">
+                                      <div align="center"></div>
+                                    </div></td>
+                                    <td>&nbsp;</td>
+                                    <td bgcolor="#FFFFFF"><div align="center" class="style4"></div></td>
+                                    <td><input name="submit" type="submit" class="style1" value="Predict"></td>
+                                  </tr>
+                                </table>
+					 </fieldset>
+				  </form>
+
+
+ 					<form role="form" method="POST" >
+						{% csrf_token %}
+						<fieldset>
+
+                            <hr>
+                            <div>
+                              <table width="844" height="71" border="0" align="center" >
+                                    <tr><td width="632" bgcolor="#FF0000"><div align="center"><span class="style6">Detected Geospatial Analysis for Disaster Status </span> <span class="style7">:: --&gt; </span></div></td>
+
+
+
+                                      <td width="202" bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center"><strong>{{objs}}</strong></div></td>
+                                    </tr>
+                      </table>
+
+
+
+                            </div>
+
+
+
+
+						</fieldset>
+					</form>
+				</div>
+
+				<div class="col-md-2">
+					<!-------null------>
+				</div>
+            </div>
+        </div>
+    </div>
+{% endblock %}
+    <tr>
